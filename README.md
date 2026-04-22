@@ -1,0 +1,2 @@
+# EA-SAVAGE
+Trading bot
